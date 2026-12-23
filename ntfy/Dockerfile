@@ -1,5 +1,5 @@
 # Pinned official upstream image. scripts/appctl.py rewrites this line on upgrade.
-FROM binwiederhier/ntfy:v2.38.4@sha256:921f9adcb8687d2e72904519b572f7dafdcba51fc37984d0df5466c88ec15559
+FROM binwiederhier/ntfy:v2.39.0@sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d
 
 ARG BUILD_VERSION
 ARG BUILD_ARCH
